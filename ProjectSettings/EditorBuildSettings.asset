@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Lewel1.unity
+    guid: ba084bc25be59e84fb025d318e098c04
+  - enabled: 1
+    path: Assets/Scenes/Lewel2.unity
+    guid: d97cd8b94242ddf42be94ecb71bfa8c7
+  - enabled: 1
+    path: Assets/Scenes/Lewel3.unity
+    guid: 65e06a78d6415d143b00a36abfddaba3
+  - enabled: 1
+    path: Assets/Scenes/Lewel4.unity
+    guid: 5dc097210bc7b914e973d5a06b415999
+  - enabled: 1
+    path: Assets/Scenes/Lewel5.unity
+    guid: 7a542cba96a94a44590642668d38c164
+  - enabled: 1
+    path: Assets/Scenes/Lewel6.unity
+    guid: 84d909e7e871b9f46964b1ecc2de74c3
+  m_configObjects: {}
